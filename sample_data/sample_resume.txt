@@ -1,0 +1,29 @@
+AGASTYA SHARMA
+B.Tech, Electronics & Communication Engineering
+The LNM Institute of Information Technology, Jaipur | Expected 2027
+Email: agastya@example.com | GitHub: github.com/agastya | LinkedIn: /in/agastya
+
+SUMMARY
+Second-year ECE student who enjoys building practical software. Comfortable with
+Python and picking up new tools quickly. Looking for a software/AI internship where
+I can build real things and learn from a strong team.
+
+SKILLS
+Languages: Python, C, basic JavaScript, SQL
+Tools & Libraries: Git, Linux, NumPy, Pandas, Flask, SQLite, REST APIs
+Concepts: Data structures, OOP, basic ML, prompt engineering
+
+PROJECTS
+Expense Tracker CLI (Python) - A command-line tool that categorizes expenses from a
+CSV and prints monthly summaries. Used SQLite for storage and argparse for the CLI.
+
+Weather Dashboard (Flask) - A small web app that shows a 5-day forecast for a city
+using a public weather API, with a clean HTML/CSS front end.
+
+EXPERIENCE
+Coordinator, College Tech Club (2024-present) - Organized two coding workshops for
+~60 juniors on Git and Python basics.
+
+ACHIEVEMENTS
+- Solved 250+ problems on competitive programming sites.
+- Runner-up, intra-college mini-hackathon (built a study-planner web app in 24h).

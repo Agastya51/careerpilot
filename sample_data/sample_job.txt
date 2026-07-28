@@ -1,0 +1,22 @@
+Software Engineering Intern (AI / Backend)
+Company: Nimbus Labs
+
+About us:
+Nimbus Labs builds developer tools that help engineering teams ship faster. Our
+platform gives teams observability and automation around their CI/CD pipelines.
+
+What you'll do:
+- Build and maintain backend services in Python (FastAPI).
+- Work with LLM-powered features: prompt design, tool calling, and evaluation.
+- Write clean, well-tested code and participate in code reviews.
+- Collaborate with the team on designing small features end to end.
+
+What we're looking for:
+- Solid programming fundamentals; comfortable with Python.
+- Familiarity with REST APIs and databases (SQL or NoSQL).
+- Curiosity about AI/LLMs and a willingness to learn quickly.
+- Bonus: experience with Git, Docker, or building side projects.
+
+Nice to have:
+- Any exposure to building agents, RAG, or working with the OpenAI/Anthropic APIs.
+- A portfolio of personal projects on GitHub.
