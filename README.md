@@ -147,6 +147,3 @@ loop · a follow-up-email agent · multiple base resumes. See `PROJECT_GUIDE.md`
 
 MIT — see [LICENSE](LICENSE).
 
-Built as a learning project. The design intentionally follows the
-[Impeccable "slop" anti-patterns](https://impeccable.style/slop/) to avoid the
-usual AI-generated look.
