@@ -10,7 +10,7 @@ role, critiques and improves its own work, and hands you polished Word / PDF fil
 ![Groq](https://img.shields.io/badge/LLM-Groq%20%7C%20Llama%203.3-2f6b57)
 ![License](https://img.shields.io/badge/License-MIT-informational)
 
-🔗 **Live demo:** _add your Streamlit link here after deploying_
+🔗 **Live demo:** _https://careerpilot-jfognhcxpbz8qciu96ngjq.streamlit.app/_
 
 <!-- Add a screenshot: save one as docs/screenshot.png, then uncomment: -->
 <!-- ![CareerPilot](docs/screenshot.png) -->
